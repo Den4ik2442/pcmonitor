@@ -1,0 +1,7 @@
+build/
+dist/
+lib/
+__pycache__/
+*.pyc
+pcmonitor.ico
+*.log
